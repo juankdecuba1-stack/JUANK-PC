@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-4">
+  <div class="row align-items-start">
+    <!-- Columna izquierda: Imagen -->
+    <div class="col-md-5 col-12 text-center mb-3 mb-md-0 fade-zoom">
+      <img src="{{ audiovisual.caratula.url }}" alt="{{ audiovisual.titulo }}" 
+           class="img-fluid border border-warning rounded shadow">
+    </div>
+
+    <!-- Columna derecha: Información -->
+    <div class="col-md-7 col-12 fade-zoom">
+      <h2 class="text-warning">{{ audiovisual.titulo }}</h2>
+      <p><span class="info-label">Categoría:</span> {{ audiovisual.categoria }}</p>
+      <p><span class="info-label">Género:</span> {{ audiovisual.genero }}</p>
+      <p><span class="info-label">Año:</span> {{ audiovisual.anio }}</p>
+      <p><span class="info-label">País:</span> {{ audiovisual.pais }}</p>
+      <hr class="border-warning">
+      <p class="text-light text-justify">{{ audiovisual.descripcion }}</p>
+
+      <!-- Botón de volver -->
+      <a href="{% url 'catalogo:lista_audiovisuales' %}" 
+         class="btn btn-warning text-black fw-bold mt-3">Volver al catálogo</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

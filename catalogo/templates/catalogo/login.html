@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6 col-lg-5">
+    <div class="card bg-black border-warning shadow-lg">
+      <div class="card-body px-4 py-5">
+        <h2 class="card-title text-warning text-center mb-3">Iniciar sesión</h2>
+        <p class="text-secondary text-center mb-4">Ingresa tu nombre para unirte al chat grupal y comentar sobre series.</p>
+        {% if error %}
+          <div class="alert alert-warning text-dark">{{ error }}</div>
+        {% endif %}
+        <form method="post" action="{% url 'catalogo:login' %}">
+          {% csrf_token %}
+          <input type="hidden" name="next" value="{{ next }}">
+          <div class="mb-3">
+            <label class="form-label text-light" for="username">Nombre de usuario</label>
+            <input id="username" name="username" class="form-control chat-input" type="text" placeholder="Tu nombre o alias" required>
+          </div>
+          <div class="d-grid gap-2">
+            <button class="btn btn-warning text-black fw-bold" type="submit">Iniciar sesión</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

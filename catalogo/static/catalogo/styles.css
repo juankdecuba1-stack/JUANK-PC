@@ -1,0 +1,256 @@
+/* Fondo general */
+body {
+    background-color: #121212; /* negro elegante */
+    color: #f5f5f5;            /* texto claro */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Títulos principales */
+h1, h2, h5 {
+    color: orange; /* anaranjado */
+}
+
+/* Texto general */
+p {
+    color: #e0e0e0;
+}
+
+/* Logo principal */
+.logo {
+    display: block;
+    margin: 0 auto;    
+    max-width: 250px;    
+    height: auto;          
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 2px solid orange;
+}
+.nav-link {
+  color: #fff !important;
+  transition: color 0.2s ease;
+}
+.nav-link:hover {
+  color: orange !important;
+  text-shadow: 0 0 8px rgba(255,165,0,0.6); /* glow dorado */
+}
+.nav-link i {
+  margin-right: 5px;
+  transition: color 0.2s ease;
+}
+.nav-link:hover i {
+  color: orange !important;
+}
+
+/* Buscador en navbar */
+.navbar form {
+    align-items: center;
+}
+.navbar .form-control,
+.navbar .form-select {
+    font-size: 0.85rem;
+    padding: 4px 8px;
+    background-color: #000;
+    color: #fff;
+    border: 1px solid orange;
+}
+.navbar .form-control:focus {
+    box-shadow: 0 0 5px orange;
+    border-color: orange;
+}
+/* Placeholder en el buscador */
+.navbar .form-control::placeholder {
+  color: #fff;        /* blanco */
+  opacity: 0.8;       /* translúcido */
+  font-style: italic; /* opcional */
+}
+
+/* Tarjetas con borde dorado permanente */
+.card,
+.compact-card {
+  border: 2px solid rgb(223, 199, 156) !important;   /* fuerza borde naranja */
+  box-shadow: 0 0 8px rgba(255, 165, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover,
+.compact-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 165, 0, 0.8); 
+  border-color: orange !important;
+  max-width: 300px;
+}
+
+/* Imagenes uniformes */
+.card-img-top {
+    width: 100%;
+    height: 120px;      
+    object-fit: cover;
+    object-position: center;
+}
+.fixed-img {
+  width: 100%;
+  height: 180px;        
+  object-fit: cover;    
+  object-position: center;
+}
+.compact-card img {
+  width: 100%;
+  height: 150px;          
+  object-fit: contain;    
+  object-position: center;
+  background-color: #000; 
+  padding: 4px;           
+}
+
+/* Contenido distribuido */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 6px;  
+}
+.card-info {
+    flex-grow: 1;
+}
+
+/* Enlaces de tarjeta */
+.card-link {
+  text-decoration: none; 
+  color: inherit;
+}
+.card-link .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.card-link .card:hover {
+  border-color: orange;
+  box-shadow: 0 0 12px rgba(255, 140, 0, 0.7);
+}
+
+/* Títulos en anaranjado */
+.card-title {
+  color: orange;
+  font-weight: bold;
+}
+
+/* Imagen en detalle */
+.img-fluid {
+  max-height: 400px;
+  object-fit: contain;
+}
+
+/* Etiquetas */
+.info-label {
+  color: orange;
+  font-weight: bold;
+}
+
+/* Justificar texto */
+.text-justify {
+  text-align: justify;
+}
+
+/* Animación fade + zoom */
+.fade-zoom {
+  opacity: 0;
+  transform: scale(0.95);
+  animation: fadeZoomIn 0.6s ease forwards;
+}
+@keyframes fadeZoomIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Botón fijo abajo */
+.card-footer-btn {
+    margin-top: auto;
+    text-align: right;
+}
+
+/* Botones */
+.btn-outline-warning {
+    color: orange;
+    border-color: orange;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+}
+.btn-outline-warning:hover {
+    background-color: orange;
+    color: #000;
+}
+
+/* Etiquetas de categoría y año */
+.card .info-label {
+    color: #17a2b8; 
+    font-weight: bold;
+}
+.card .card-text {
+    margin-bottom: 0.5rem;
+}
+
+/* Logo en la barra de navegación */
+.navbar-brand img {
+    max-height: 70px;   
+    height: auto;      
+    width: auto;        
+}
+
+/* Login y chat profesional */
+.chat-panel {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: rgba(10, 10, 12, 0.95);
+    border: 1px solid rgba(255, 190, 70, 0.18);
+    border-radius: 24px;
+    box-shadow: 0 0 50px rgba(255, 165, 0, 0.12);
+}
+.chat-feed {
+    max-height: 520px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+.chat-message {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 1rem 0;
+}
+.chat-message:last-child {
+    border-bottom: none;
+}
+.chat-message .username {
+    color: #ffb347;
+    font-weight: 700;
+}
+.chat-message .timestamp {
+    color: #8f8f8f;
+    font-size: 0.85rem;
+}
+.chat-input {
+    background-color: #111317;
+    border: 1px solid rgba(255, 190, 70, 0.25);
+    color: #f8f9fa;
+}
+.chat-input:focus {
+    box-shadow: 0 0 12px rgba(255, 165, 0, 0.28);
+    border-color: #ffb347;
+}
+.chat-input-group .form-control {
+    border-top-left-radius: 0.85rem;
+    border-bottom-left-radius: 0.85rem;
+}
+.chat-input-group .btn-chat {
+    border-top-right-radius: 0.85rem;
+    border-bottom-right-radius: 0.85rem;
+    min-width: 140px;
+}
+.btn-chat {
+    background: linear-gradient(135deg, #ffb347 0%, #ffd54f 100%);
+    border: none;
+}
+.chat-panel h2,
+.chat-panel p {
+    color: #f8f8f8;
+}

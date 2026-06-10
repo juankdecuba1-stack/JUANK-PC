@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 class="text-center mb-4">Catálogo Audiovisual</h1>
+<div class="row">
+  {% if audiovisuales %}
+    {% for item in audiovisuales %}
+      <div class="col-md-3 col-sm-6 mb-4">
+        <a href="{% url 'catalogo:detalle_audiovisual' item.id %}" class="card-link">
+          <div class="card bg-dark shadow-lg h-100 text-light compact-card">
+
+            <!-- Imagen fija y alineada -->
+            <img src="{{ item.caratula.url }}" class="card-img-top fixed-img" alt="{{ item.titulo }}">
+            
+            <div class="card-body p-2">
+              <h6 class="card-title text-warning mb-2">{{ item.titulo }}</h6>
+              <p class="card-text mb-1"><span class="info-label">Categoría:</span> {{ item.categoria }}</p>
+              <p class="card-text mb-1"><span class="info-label">País:</span> {{ item.pais }}</p>
+              <p class="card-text mb-1"><span class="info-label">Año:</span> {{ item.anio }}</p>
+              
+            </div>
+          </div>
+        </a>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p class="text-center text-warning">No se encontraron coincidencias.</p>
+  {% endif %}
+</div>
+{% endblock %}
